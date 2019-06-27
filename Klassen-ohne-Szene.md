@@ -1,0 +1,1 @@
+Hier werden alle Klassen abgelegt, die wir für die Android App programmiert haben und keine Ausgabe haben.
